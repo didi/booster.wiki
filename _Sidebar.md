@@ -1,7 +1,7 @@
 ## Booster Wiki
 
-- [Overview](./Overview) | [概览](./Overview-CN)
-- [Roadmap](./Roadmap) | [路线图](./Roadmap-CN)
+- [Overview](./Overview) | [概览](./概览)
+- [Roadmap](./Roadmap) | [路线图](./路线图)
 
 ## Tutorial
 
