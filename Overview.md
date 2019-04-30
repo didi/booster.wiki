@@ -6,7 +6,7 @@ The following figure shows the architecture of Booster:
 
 ## Built-in Transformers
 
-- [booster-transform-bugfix-toast](../tree/master/booster-transform-bugfix-toast)
+- [booster-transform-toast](../tree/master/booster-transform-toast)
 
     Used to fix system bug caused by Toast on Android 7.1.1 (N MR1)
 
