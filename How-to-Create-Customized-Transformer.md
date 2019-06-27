@@ -1,6 +1,6 @@
 ## Implementing Transformer SPI
 
-Booster provides both [Binary Transformer](../tree/master/booster-transform-spi) and [ASM-based Transformer](../tree/master/booster-transform-asm), the following sample code shows how to create an instance of transformer for bytecode manipulation.
+Booster provides [Binary Transformer](../tree/master/booster-transform-spi), [ASM-based Transformer](../tree/master/booster-transform-asm) and [Javassist-based Transformer](../tree/master/booster-transform-javassist), the following sample code shows how to create an instance of transformer for bytecode manipulation.
 
 ### MyTransformer.kt
 
@@ -37,3 +37,7 @@ Typically, there are two approaches to apply customized tasks:
       }
   }
   ```
+
+### Sample Code
+
+Please see [transformer-with-asm](https://github.com/boostersamples/transformer-with-asm) and [transformer-with-javassist](https://github.com/boostersamples/transformer-with-javassist)
