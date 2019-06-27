@@ -10,5 +10,5 @@
 
 ## Samples
 
-- [ASM-based Transformer](https://github.com/boostersamples/transformer-with-asm)
-- [Javassist-based Transformer](https://github.com/boostersamples/transformer-with-javassist)
+- [transformer-with-asm](https://github.com/boostersamples/transformer-with-asm)
+- [transformer-with-javassist](https://github.com/boostersamples/transformer-with-javassist)
