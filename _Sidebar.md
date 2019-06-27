@@ -8,5 +8,7 @@
 - [Create task](./How-to-Create-Customized-Task)
 - [Create transformer](./How-to-Create-Customized-Transformer)
 
-## Release Notes
+## Samples
 
+- [ASM-based Transformer](https://github.com/boostersamples/transformer-with-asm)
+- [Javassist-based Transformer](https://github.com/boostersamples/transformer-with-javassist)
