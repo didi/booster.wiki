@@ -16,6 +16,7 @@ Performance optimizatin is the primary functionality of Booster, so we shall spa
 - Multithreading
 - Shared Preferences
 - WebView Preloading
+- XML Layout Transpiling (Translate Layout XML to Java)
 
 ## Lint
 
@@ -36,4 +37,3 @@ The current implementation of [LintTransformer](../tree/master/booster-transform
 ## Resource Compression
 
 Usually, reducing the quality of an image by 10% to 20% does not have any visible impact, so we are going to apply lossy compression to reduce the image size, and smaller the size is better the performance will be.
-
